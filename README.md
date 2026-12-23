@@ -6,10 +6,10 @@
 
 <p align="left">
   <a href="https://apps.apple.com/us/app/scrollshot-long-screenshot/id6760192003" target="_blank">
-    <img src="https://img.shields.io/badge/iOS-000000?style=flat&logo=apple&logoColor=white" alt="iOS" height="128" />
+    <img src="https://img.shields.io/badge/iOS-000000?style=flat&logo=apple&logoColor=white" alt="iOS" height="256" />
   </a>
   <a href="https://scrollshot.work/#download-mac" target="_blank">
-    <img src="https://img.shields.io/badge/macOS-000000?style=flat&logo=apple&logoColor=white" alt="macOS" height="128" />
+    <img src="https://img.shields.io/badge/macOS-000000?style=flat&logo=apple&logoColor=white" alt="macOS" height="256" />
   </a>
 </p>
 
